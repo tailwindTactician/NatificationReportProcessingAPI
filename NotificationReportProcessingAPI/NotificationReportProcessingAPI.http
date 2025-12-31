@@ -1,0 +1,6 @@
+@NotificationReportProcessingAPI_HostAddress = http://localhost:5101
+
+GET {{NotificationReportProcessingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
